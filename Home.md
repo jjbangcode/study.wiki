@@ -39,4 +39,5 @@ dbgap data authoized
 
         7.RUS의 예는 GDS 웹 사이트에서 찾을 수 있습니다. RUS를 4500 자로 제한하십시오.
 
-
+    * title 
+      Compare pathogenic variant detection ability of deleterious prediction method and single amino acid variant.
