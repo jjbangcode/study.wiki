@@ -26,3 +26,8 @@ chr19   799413 799443
 chr19   803561 803636
 chr19   804036 804438
 chr19   804532 804582
+
+
+2. ENG로 바로 만들기
+https://genome.ucsc.edu/cgi-bin/hgTables
+여기서 region 입력하고 identifire에다가 원하는 ENST 아이디만 넣음 바로 완성 
